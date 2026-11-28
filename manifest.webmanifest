@@ -1,0 +1,9 @@
+{
+  "name": "EDUCA SYSTEM School Management",
+  "short_name": "EDUCA SYSTEM",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#102a43",
+  "description": "EDUCA SYSTEM multi-school management platform \u2014 Platform Owner Console"
+}
